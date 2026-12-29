@@ -6,9 +6,9 @@
     "downloader_code": "9910735"
   },
   "windows": {
-    "build": 60,
-    "url": "https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/windows-1.0.0%2B60/PhantomTV_Setup.exe",
-    "changelog": "Application disponible en 5 langues. Cle Free instantanee. Ecran d'activation reorganise avec guide etape par etape."
+    "build": 65,
+    "url": "https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/windows-2.0.2%2B65/PhantomTV_Setup.exe",
+    "changelog": "Phantom TV 2.0 : nouveau design bleu, accueil avec menus et films recents, Mon abonnement IPTV (date de fin affichee), confirmation avant de quitter, profils en tuiles. Messagerie remplacee par le contact par e-mail."
   },
   "firestick": {
     "build": 58,
