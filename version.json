@@ -6,9 +6,9 @@
     "downloader_code": "9910735"
   },
   "windows": {
-    "build": 65,
-    "url": "https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/windows-2.0.2%2B65/PhantomTV_Setup.exe",
-    "changelog": "Phantom TV 2.0 : nouveau design bleu, accueil avec menus et films recents, Mon abonnement IPTV (date de fin affichee), confirmation avant de quitter, profils en tuiles. Messagerie remplacee par le contact par e-mail."
+    "build": 66,
+    "url": "https://github.com/phantom-tv-releases/phantom-tv-releases_public/releases/download/windows-2.0.3%2B66/PhantomTV_Setup.exe",
+    "changelog": "Phantom TV 2.0.3 : profils en tuiles avec adresse du serveur, achat Premium simplifie, mentions legales en 5 langues, ecran Contact redessine, corrections et ameliorations."
   },
   "firestick": {
     "build": 66,
